@@ -190,9 +190,9 @@ router.post("/create-checkout-session", async (req, res) => {
       mode: "payment",
       products: lineItems,
       success_url:
-        "https://www.fawahaljabal.com/SuccessRedirect?client_reference_id=" +
+        "https://www.fawahaljaball.com/SuccessRedirect?client_reference_id=" +
         nowId,
-      cancel_url: "https://www.fawahaljabal.com/cancel",
+      cancel_url: "https://www.fawahaljaball.com/cancel",
 
       metadata: {
         email: String(email || "غير محدد"),
