@@ -17,8 +17,8 @@ app.use(cookieParser());
 
 // Enhanced CORS configuration
 const allowedOrigins = [
-  "https://www.fawahaljabal.com",
-  "https://fawahaljabal.com",
+  "https://www.fawahaljaball.com",
+  "https://www.fawahaljaball.com",
   "http://localhost:5173",
 ];
 
