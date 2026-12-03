@@ -16,7 +16,7 @@ const THAWANI_API_URL = process.env.THAWANI_API_URL;
 const THAWANI_PUBLISH_KEY = process.env.THAWANI_PUBLISH_KEY;
 
 const app = express();
-app.use(cors({ origin: "https://www.fawahaljabal.com" }));
+app.use(cors({ origin: "https://www.fawahaljaball.com" }));
 app.use(express.json());
 
 // ========================= create-checkout-session =========================
@@ -230,7 +230,7 @@ router.post("/create-checkout-session", async (req, res) => {
       });
     }
 
-    const paymentLink = `https://uatcheckout.thawani.om/pay/${sessionId}?key=${THAWANI_PUBLISH_KEY}`;
+    const paymentLink = `https://checkout.thawani.om/pay/${sessionId}?key=${THAWANI_PUBLISH_KEY}`;
 
     res.json({
       id: sessionId,
